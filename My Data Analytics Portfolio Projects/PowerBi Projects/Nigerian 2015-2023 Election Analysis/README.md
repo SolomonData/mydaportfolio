@@ -31,5 +31,6 @@ This project analyzes Nigerian election results from 2015 to 2023 to uncover vot
 
 # Files Included
 
-- Power Bi Dashboard & Insights
+- Power Bi Dashboards
+- Insights
 - Election Dataset
